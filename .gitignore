@@ -1,0 +1,37 @@
+# Secrets and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+token*.json
+secrets/
+
+# Local data: leads, emails, databases
+*.db
+*.db-*
+*.sqlite*
+*.csv
+*.eml
+*.log
+outbox/
+data/
+
+# Tooling
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+.DS_Store
+.vscode/
+.idea/
